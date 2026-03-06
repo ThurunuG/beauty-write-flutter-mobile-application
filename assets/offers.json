@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "CR Book",
+    "description": "A4-sized CR Book with single-ruled clean pages",
+    "offer": "10% off",
+    "imagePath": "images/cr-book.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Exercise Book",
+    "description": "A5-sized Ex Book with single-ruled clean pages",
+    "offer": "15% off",
+    "imagePath": "images/ex-book.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Gel Pens",
+    "description": "High-quality gel pens with sharp pointers",
+    "offer": "13% off",
+    "imagePath": "images/gel-pens.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Colour Pens",
+    "description": "Set of gel pens in various colors",
+    "offer": "20% off",
+    "imagePath": "images/colour-pens.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Colour Pencils",
+    "description": "A set of high-quality colored pencils",
+    "offer": "20% off",
+    "imagePath": "images/colour-pencils.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Pastels",
+    "description": "Soft pastels for creating colorful drawings",
+    "offer": "18% off",
+    "imagePath": "images/pastels.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Glue",
+    "description": "Quality glue suitable for various craft",
+    "offer": "10% off",
+    "imagePath": "images/glue.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Marker (Black)",
+    "description": "Permanent black marker with a sharp tip",
+    "offer": "16% off",
+    "imagePath": "images/black-marker.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Marker (Blue)",
+    "description": "Permanent blue marker with a sharp tip",
+    "offer": "16% off",
+    "imagePath": "images/blue-marker.jpg"
+  },
+  {
+    "id": 10,
+    "name": "A4 Sheets",
+    "description": "High-quality A4 sheets suitable for printing",
+    "offer": "16% off",
+    "imagePath": "images/a4-sheets.jpg"
+  }
+]
